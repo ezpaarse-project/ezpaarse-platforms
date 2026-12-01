@@ -45,7 +45,8 @@
     "joco.naxosmusiclibrary.com",
     "joco.naxosspokenwordlibrary.com",
     "joco.naxosvideolibrary.com",
-    "joco.naxosmusicbox.com"
+    "joco.naxosmusicbox.com",
+    "hkpl.naxosspokenwordlibrary.com"
   ],
   "version": "2019-08-15",
   "status": "stable"
