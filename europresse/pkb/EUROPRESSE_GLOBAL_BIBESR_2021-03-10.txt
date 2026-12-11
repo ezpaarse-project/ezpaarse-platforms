@@ -300,7 +300,6 @@ Le Mirabel (St-Jérôme, QC)			2008			2017			http://nouveau.europresse.com		QMI	
 Le Mirabel (St-Jérôme, QC) (site web)			2009			2017			http://nouveau.europresse.com		WQMI		fulltext			serial								P	
 Le Peuple - Lévis (QC)			2010			2017			http://nouveau.europresse.com		QPA		fulltext			serial								P	
 Le Peuple - Lévis (QC) (site web)			2011			2017			http://nouveau.europresse.com		WQPA		fulltext			serial								P	
-Le Peuple - Lotbinière (QC)			2008						http://nouveau.europresse.com		QPB		fulltext			serial								P	
 Le Quotidien du Tourisme	1152-8729		2014			2018			http://nouveau.europresse.com		LVD		fulltext			serial								P	
 Le Régional (Aylmer, Hull)			2004			2005			http://nouveau.europresse.com		QU		fulltext			serial								P	
 Le Régional (Est de Montréal)			2005			2006			http://nouveau.europresse.com		JR		fulltext			serial								P	

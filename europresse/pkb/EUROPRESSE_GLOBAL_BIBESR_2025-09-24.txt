@@ -66,9 +66,7 @@ The Zimbabwean (web Site Ref.)			2024-09-23						https://nouveau.Europresse.com/
 The Montgomery Herald (wv) (web Site Ref.)			2024-09-23						https://nouveau.Europresse.com/source/WMABU		WMABU		fulltext	TYPE=Presse Web référencée		serial								P	
 78actu (site Web Réf.)			2024-09-23						https://nouveau.Europresse.com/source/WAACK		WAACK		fulltext	TYPE=Presse Web référencée		serial								P	
 Emploi Environnement (site Web Réf.)			2024-09-23						https://nouveau.Europresse.com/source/WEAEC		WEAEC		fulltext	TYPE=Presse Web référencée		serial								P	
-Al Bawaba (web Site)			2017-01-05						https://nouveau.Europresse.com/source/NALC		NALC		fulltext	TYPE=Presse Web		serial								P	
 Environnement Magazine (site Web)			1970-01-01			2017-09-21			https://nouveau.Europresse.com/source/VMO		VMO		fulltext	TYPE=Presse Web		serial								P	
 Insidecounsel (web Site Ref.)			2024-09-23						https://nouveau.Europresse.com/source/WIACD		WIACD		fulltext	TYPE=Presse Web référencée		serial								P	
 Aéroports De Montréal (qc) (site Web Réf.)			2024-09-23			2024-11-04			https://nouveau.Europresse.com/source/WAABL		WAABL		fulltext	TYPE=Sites Web de référence		serial								P	
-Australian Journal Of Language And Literacy			2015-02-01						https://nouveau.Europresse.com/source/GAAGQ		GAAGQ		fulltext	TYPE=Presse Web		serial								P	
 Paris Match (site Web)			2009-02-20						https://nouveau.Europresse.com/source/LPB		LPB		fulltext	TYPE=Presse Web		serial								P	

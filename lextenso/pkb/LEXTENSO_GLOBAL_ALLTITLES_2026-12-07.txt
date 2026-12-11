@@ -1,0 +1,28 @@
+publication_title	print_identifier	online_identifier	date_first_issue_online	num_first_vol_online	num_first_issue_online	date_last_issue_online	num_last_vol_online	num_last_issue_online	title_url	first_author	title_id	embargo_info	coverage_depth	notes	publisher_name	publication_type	date_monograph_published_print	date_monograph_published_online	monograph_volume	monograph_edition	first_editor	parent_publication_title_id	preceding_publication_title_id	access_type	bestppn
+L'ESSENTIEL Droit des contrats	1961-4942	2107-5875	2008-06-01		1			11	https://www.labase-lextenso.fr/l-essentiel-droit-des-contrats/		DCO		fulltext		Lextenso	serial								P	137750447
+L'ESSENTIEL Droit de la distribution et de la concurrence	2552-0768	2822-8677	2017		01			10	https://www.labase-lextenso.fr/l-essentiel-droit-de-la-distribution-et-de-la-concurrence/		DDC		fulltext		Lextenso	serial								P	224350307
+Cahiers de l'arbitrage	2107-5387	2118-7134	2010		1			2	https://www.labase-lextenso.fr/cahiers-de-l-arbitrage/		CAPJIA		fulltext		Lextenso	serial								P	147485118
+L'ESSENTIEL Droit bancaire	2110-8188	2257-087X	2010-09-01		1			10	https://www.labase-lextenso.fr/l-essentiel-droit-bancaire/		DBA		fulltext		Lextenso	serial								P	147490324
+Revue générale du droit des assurances	1273-3407	1963-1766	1995		1995-1			11	https://www.labase-lextenso.fr/revue-generale-du-droit-des-assurances/		RGA		fulltext		Lextenso	serial								P	118004123
+L'ESSENTIEL Droit de l'immobilier et urbanisme	1969-0649	2107-5867	2008-11-05		1			10	https://www.labase-lextenso.fr/l-essentiel-droit-de-l-immobilier-et-urbanisme/		DIU		fulltext		Lextenso	serial								P	137751524
+L'ESSENTIEL Droit du numérique		3100-105X	2025-10-09		1			10	https://www.labase-lextenso.fr/l-essentiel-droit-du-numerique/		DNU		fulltext	Numérotation ISSN en cours	Lextenso	serial								P	294126937
+Defrénois	2116-9578	1963-1774	1990-01-15		1			40	https://www.labase-lextenso.fr/defrenois/		DEF		fulltext		Lextenso	serial								P	118001655
+L'ESSENTIEL Droit de la famille et des personnes	2102-3573	2107-5859	2009-04-01		1			10	https://www.labase-lextenso.fr/l-essentiel-droit-de-la-famille-et-des-personnes/		DFP		fulltext		Lextenso	serial								P	137761414
+Revue Pratique Droit des Affaires		3076-386X	2025-01-30		1			10	https://www.labase-lextenso.fr/revue-pratique-droit-des-affaires/		RDA		fulltext	Numérotation ISSN en cours	Lextenso	serial								P	283906278
+L'ESSENTIEL Droit de la propriété intellectuelle	2109-2133	2257-0837	2010-05-01		1			11	https://www.labase-lextenso.fr/l-essentiel-droit-de-la-propriete-intellectuelle/		DPI		fulltext		Lextenso	serial								P	147489709
+Revue des contrats	1763-5594	1963-1758	2003-12-01		1			3	https://www.labase-lextenso.fr/revue-des-contrats/		RDC		fulltext		Lextenso	serial								P	118003577
+Flash Defrénois	2112-776X	2257-4182	2012-01-09		01			40	https://www.labase-lextenso.fr/flash-defrenois/		DFF		fulltext		Lextenso	serial								P	15916978X
+L'ESSENTIEL Droit des assurances	2112-3322	2257-0853	2010-10-12		1			10	https://www.labase-lextenso.fr/l-essentiel-droit-des-assurances/		DAS		fulltext		Lextenso	serial								P	147489350
+Revue française de finances publiques	0294-0833	2257-2813	2010		109			176	https://www.labase-lextenso.fr/revue-francaise-de-finances-publiques/		RFFP		fulltext		Lextenso	serial								P	147493161
+Petites affiches	3003-2989	1626-0007	1993-07-01		52			11	https://www.labase-lextenso.fr/petites-affiches/		LPA		fulltext		Lextenso	serial								P	058855076
+L'ESSENTIEL Droits africains des affaires	2552-1381	2822-8634	2017		1			11	https://www.labase-lextenso.fr/l-essentiel-droits-africains-des-affaires/		DAA		fulltext		Lextenso	serial								P	22445126X
+Les Cahiers Sociaux	2268-6851	2417-940X	2004-01-01		156	2018-07-01		309	https://www.labase-lextenso.fr/les-cahiers-sociaux/		CSB		fulltext		Lextenso	serial								P	175889120
+L'ESSENTIEL Droit des entreprises en difficulté	2101-4647	2107-5883	2009-04-01		1			11	https://www.labase-lextenso.fr/l-essentiel-droit-des-entreprises-en-difficulte/		DED		fulltext		Lextenso	serial								P	137755546
+Gazette du Palais	0242-6331	1963-1804	1999-06-01		152			38	https://www.labase-lextenso.fr/gazette-du-palais/		GPL		fulltext		Lextenso	serial								P	127809937
+Les nouveaux Cahiers du Conseil constitutionnel	2112-2679	1968-3820	2012-04-01		35	2018-04-01		59	https://www.labase-lextenso.fr/les-nouveaux-cahiers-du-conseil-constitutionnel/		NCCC		fulltext		Lextenso	serial								P	154818224
+Penant	0034-1894	2534-0395	2013		882			924	https://www.labase-lextenso.fr/penant/		PENA		fulltext		Lextenso	serial								P	194037355
+Bulletin Joly Entreprises en difficulté	2115-2578	2257-3577	2011-03-01		1			6	https://www.labase-lextenso.fr/bulletin-joly-entreprises-en-difficulte/		BJE		fulltext		Lextenso	serial								P	151541310
+Revue du droit public	0035-2578	1963-1790	2005		1			3	https://www.labase-lextenso.fr/revue-du-droit-public/		RDP		fulltext		Lextenso	serial								P	118005138
+Bulletin Joly Travail	2646-7070	2647-462X	2018-09-01		01			12	https://www.labase-lextenso.fr/bulletin-joly-travail/		BJT		fulltext		Lextenso	serial								P	23014537X
+Bulletin Joly Sociétés	1285-0888	1963-1731	1986		1			12	https://www.labase-lextenso.fr/bulletin-joly-societes/		BJS		fulltext		Lextenso	serial								P	118000020
+Bulletin Joly Bourse	1638-9468	1963-174X	1993		1			6	https://www.labase-lextenso.fr/bulletin-joly-bourse/		BJB		fulltext		Lextenso	serial								P	117999350
